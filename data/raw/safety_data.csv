@@ -1,0 +1,10 @@
+crime_rate,street_lighting,crowd_density,safety_score
+high,poor,low,unsafe
+low,good,high,safe
+medium,average,medium,safe
+high,poor,medium,unsafe
+low,good,low,safe
+medium,poor,low,unsafe
+high,average,medium,unsafe
+low,good,high,safe
+medium,good,medium,safe
